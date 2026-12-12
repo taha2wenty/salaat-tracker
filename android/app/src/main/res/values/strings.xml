@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Salaat Tracker by TahaEssayeb</string>
+    <string name="title_activity_main">Salaat Tracker by TahaEssayeb</string>
+    <string name="package_name">com.taha2wenty.salaattracker</string>
+    <string name="custom_url_scheme">com.taha2wenty.salaattracker</string>
+</resources>
